@@ -1,0 +1,8 @@
+{
+    "C_Cpp.errorSquiggles": "disabled",
+    "files.associations": {
+        "typeinfo": "c",
+        "stdio.h": "c"
+    },
+    "liveServer.settings.port": 5503
+}
