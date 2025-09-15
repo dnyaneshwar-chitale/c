@@ -63,6 +63,7 @@ int main() {
     fclose(ptr);
 
     
+    
 
     fscanf(ptr, "%s %d", name, &age);
     printf("From File:\nName: %s\nAge: %d\n", name, age);
